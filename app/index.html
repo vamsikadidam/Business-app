@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#103d34">
+<title>SVS &amp; KK Catering</title>
+<link rel="stylesheet" href="style.css">
+<script src="billing.js" defer></script>
+<script src="labels.js" defer></script>
+<script src="image.js" defer></script>
+<script src="bill-artwork.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="brand"><img id="brand-portrait" src="venkateswara.jpg" alt="శ్రీ వేంకటేశ్వర స్వామి" width="46" height="46"> SVS &amp; KK Catering</div>
+  <div class="header-actions">
+    <button id="search-toggle" type="button" aria-controls="event-search-form" aria-expanded="false"><span aria-hidden="true" class="search-icon"></span></button>
+    <button id="language" type="button">English</button>
+  </div>
+  <form id="event-search-form" role="search" hidden>
+    <input id="event-search" type="search" autocomplete="off">
+  </form>
+</header>
+<main id="app"></main>
+<p id="notice" role="status" hidden></p>
+</body>
+</html>
